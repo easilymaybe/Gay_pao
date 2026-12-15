@@ -26,3 +26,4 @@ int main() {
     cout << "Fahsai: 555+ see you " << day << ". Bye Bye \\(^ ^)/" << endl;
     return 0;
 }
+
